@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "symbol": "VIC",
+      "best_period": 14,
+      "sharpe": 0.0,
+      "cagr": 0.0,
+      "max_dd": 0.0,
+      "recommendation": "REVIEW",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "symbol": "VN30F1M",
+      "best_period": 14,
+      "sharpe": 0.0,
+      "cagr": 0.0,
+      "max_dd": 0.0,
+      "recommendation": "REVIEW",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "symbol": "ACB",
+      "best_period": 14,
+      "sharpe": 0.0,
+      "cagr": 0.0,
+      "max_dd": 0.0,
+      "recommendation": "REVIEW",
+      "status": "ok",
+      "error": null
+    }
+  ],
+  "top3_deploy": [
+    "VIC",
+    "VN30F1M",
+    "ACB"
+  ],
+  "bottom3_reject": [
+    "VIC",
+    "VN30F1M",
+    "ACB"
+  ],
+  "total_symbols": 3,
+  "ok_count": 3,
+  "error_count": 0,
+  "saved_csv": "data\\results\\all_symbols_20260524_143149.csv",
+  "saved_json": "data\\results\\all_symbols_20260524_143149.json"
+}

@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "symbol": "GOOD",
+      "best_period": null,
+      "oversold": null,
+      "overbought": null,
+      "sharpe": null,
+      "cagr": null,
+      "max_dd": null,
+      "win_rate": null,
+      "total_trades": null,
+      "total_return": null,
+      "oos_sharpe": null,
+      "is_default": null,
+      "recommendation": "ERROR",
+      "status": "error",
+      "error": "'best_oversold'"
+    },
+    {
+      "symbol": "BAD",
+      "best_period": null,
+      "oversold": null,
+      "overbought": null,
+      "sharpe": null,
+      "cagr": null,
+      "max_dd": null,
+      "win_rate": null,
+      "total_trades": null,
+      "total_return": null,
+      "oos_sharpe": null,
+      "is_default": null,
+      "recommendation": "ERROR",
+      "status": "error",
+      "error": "CSV not found"
+    }
+  ],
+  "top3_deploy": [],
+  "bottom3_reject": [],
+  "total_symbols": 2,
+  "ok_count": 0,
+  "error_count": 2,
+  "saved_csv": "data\\results\\all_symbols_20260524_143417.csv",
+  "saved_json": "data\\results\\all_symbols_20260524_143417.json"
+}

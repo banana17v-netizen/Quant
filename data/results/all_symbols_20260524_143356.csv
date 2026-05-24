@@ -1,0 +1,4 @@
+symbol,best_period,oversold,overbought,sharpe,cagr,max_dd,win_rate,total_trades,total_return,oos_sharpe,is_default,recommendation,status,error
+ACB,14,30,70,0.0,0.0,0.0,0.0,0,0.0,0.0,True,REVIEW,ok,
+VIC,14,30,70,-2.66,-3.18,13.44,16.67,42,-12.33,0.0,True,REJECT,ok,
+VN30F1M,14,30,70,-8.354,-2.43,12.27,46.34,123,-10.22,0.0,True,REJECT,ok,

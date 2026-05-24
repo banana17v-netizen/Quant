@@ -1,0 +1,4 @@
+symbol,open,ceiling,floor,ref_price,high,low,price_change,price_change_pct,foreign_volume,foreign_room,foreign_holding_room,avg_match_volume_2w
+VCB,,,,64600.0,,,1100.0,1.7027863777089782,,,,
+ACB,,,,22650.0,,,100.0,0.44150110375275936,,,,
+TCB,,,,32450.0,,,-200.0,-0.6163328197226503,,,,

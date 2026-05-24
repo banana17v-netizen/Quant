@@ -1,0 +1,57 @@
+{
+  "symbol": "MSN",
+  "from_date": "2023-06-01",
+  "to_date": "2025-05-01",
+  "total_combos": 400,
+  "best": {
+    "cost_pct": 0.05,
+    "period": 21,
+    "oversold": 20,
+    "overbought": 65,
+    "sharpe": -1.211,
+    "cagr_pct": 1.51,
+    "max_dd_pct": 6.73,
+    "win_rate_pct": 40.0,
+    "total_trades": 5,
+    "total_return_pct": 2.9
+  },
+  "top_results": [
+    {
+      "cost_pct": 0.05,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 65,
+      "sharpe": -1.211,
+      "cagr_pct": 1.51,
+      "max_dd_pct": 6.73,
+      "win_rate_pct": 40.0,
+      "total_trades": 5,
+      "total_return_pct": 2.9
+    },
+    {
+      "cost_pct": 0.05,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 60,
+      "sharpe": -1.213,
+      "cagr_pct": 1.49,
+      "max_dd_pct": 6.77,
+      "win_rate_pct": 40.0,
+      "total_trades": 5,
+      "total_return_pct": 2.86
+    },
+    {
+      "cost_pct": 0.1,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 65,
+      "sharpe": -1.218,
+      "cagr_pct": 1.35,
+      "max_dd_pct": 6.96,
+      "win_rate_pct": 40.0,
+      "total_trades": 5,
+      "total_return_pct": 2.6
+    }
+  ],
+  "swept_at": "2026-05-24T14:56:23.534394"
+}

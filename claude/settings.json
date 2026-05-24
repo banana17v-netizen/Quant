@@ -1,0 +1,41 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|Create",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python harness/check.py --quick"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python harness/eval.py"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "python harness/check.py",
+      "python harness/eval.py",
+      "python harness/optimizer.py",
+      "python -m pytest",
+      "pip install",
+      "git add",
+      "git commit"
+    ],
+    "deny": [
+      "rm -rf",
+      "cat .env",
+      "curl .env"
+    ]
+  }
+}

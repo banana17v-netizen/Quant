@@ -1,0 +1,57 @@
+{
+  "symbol": "STB",
+  "from_date": "2023-06-01",
+  "to_date": "2025-05-01",
+  "total_combos": 400,
+  "best": {
+    "cost_pct": 0.05,
+    "period": 21,
+    "oversold": 20,
+    "overbought": 60,
+    "sharpe": 0.0,
+    "cagr_pct": 0.0,
+    "max_dd_pct": 0.0,
+    "win_rate_pct": 0.0,
+    "total_trades": 0,
+    "total_return_pct": 0.0
+  },
+  "top_results": [
+    {
+      "cost_pct": 0.05,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 60,
+      "sharpe": 0.0,
+      "cagr_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "win_rate_pct": 0.0,
+      "total_trades": 0,
+      "total_return_pct": 0.0
+    },
+    {
+      "cost_pct": 0.05,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 65,
+      "sharpe": 0.0,
+      "cagr_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "win_rate_pct": 0.0,
+      "total_trades": 0,
+      "total_return_pct": 0.0
+    },
+    {
+      "cost_pct": 0.05,
+      "period": 21,
+      "oversold": 20,
+      "overbought": 70,
+      "sharpe": 0.0,
+      "cagr_pct": 0.0,
+      "max_dd_pct": 0.0,
+      "win_rate_pct": 0.0,
+      "total_trades": 0,
+      "total_return_pct": 0.0
+    }
+  ],
+  "swept_at": "2026-05-24T14:56:26.642919"
+}

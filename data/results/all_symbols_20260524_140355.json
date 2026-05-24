@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "symbol": "GOOD",
+      "best_period": 14,
+      "sharpe": 1.2,
+      "cagr": 12.0,
+      "max_dd": 10.0,
+      "recommendation": "DEPLOY",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "symbol": "BAD",
+      "best_period": null,
+      "sharpe": null,
+      "cagr": null,
+      "max_dd": null,
+      "recommendation": "ERROR",
+      "status": "error",
+      "error": "CSV not found"
+    }
+  ],
+  "top3_deploy": [
+    "GOOD"
+  ],
+  "bottom3_reject": [
+    "GOOD"
+  ],
+  "total_symbols": 2,
+  "ok_count": 1,
+  "error_count": 1,
+  "saved_csv": "data\\results\\all_symbols_20260524_140355.csv",
+  "saved_json": "data\\results\\all_symbols_20260524_140355.json"
+}

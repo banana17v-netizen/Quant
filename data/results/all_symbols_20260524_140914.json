@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "symbol": "VIC",
+      "best_period": 14,
+      "sharpe": 0.0,
+      "cagr": 0.0,
+      "max_dd": 0.0,
+      "recommendation": "REVIEW",
+      "status": "ok",
+      "error": null
+    }
+  ],
+  "top3_deploy": [
+    "VIC"
+  ],
+  "bottom3_reject": [
+    "VIC"
+  ],
+  "total_symbols": 1,
+  "ok_count": 1,
+  "error_count": 0,
+  "saved_csv": "data\\results\\all_symbols_20260524_140914.csv",
+  "saved_json": "data\\results\\all_symbols_20260524_140914.json"
+}

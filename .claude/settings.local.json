@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; python harness/check.py --quick 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\python.exe harness/check.py --quick 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\ruff.exe format --check tools/feature_tool.py harness/eval.py 2>&1; Write-Host \"---LINT---\"; .venv\\\\Scripts\\\\ruff.exe check tools/feature_tool.py harness/eval.py 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\ruff.exe format tools/backtest_tool.py harness/eval.py 2>&1; Write-Host \"---LINT---\"; .venv\\\\Scripts\\\\ruff.exe check tools/backtest_tool.py harness/eval.py 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\python.exe harness/eval.py 2>&1 | Select-String -Pattern \"TC|Score|PASS|FAIL|Error|assert\" | Select-Object -Last 30)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\ruff.exe format harness/optimizer.py 2>&1; .venv\\\\Scripts\\\\ruff.exe check harness/optimizer.py 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\python.exe harness/check.py 2>&1 | Select-String -Pattern \"Format|Lint|Types|Eval|PASS|FAIL|blocked|Error|error\" | ForEach-Object { $_.Line })",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\ruff.exe format --check . 2>&1; Write-Host \"---LINT---\"; .venv\\\\Scripts\\\\ruff.exe check . 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; Write-Host \"=== FORMAT ===\"; .venv\\\\Scripts\\\\ruff.exe format --check agents/ tools/ harness/ config/ main.py 2>&1; Write-Host \"`n=== LINT ===\"; .venv\\\\Scripts\\\\ruff.exe check agents/ tools/ harness/ config/ main.py 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\ruff.exe format agents/ tools/ harness/ config/ main.py 2>&1)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\python.exe harness/check.py)",
+      "PowerShell(cd \"d:\\\\quant\\\\quantvn-vn-markets\"; $env:PYTHONUTF8=1; .venv\\\\Scripts\\\\python.exe -m pytest harness/eval.py -v --tb=long 2>&1 | Select-Object -First 60)",
+      "PowerShell(cd d:\\\\quant\\\\quantvn-vn-markets; $env:PYTHONUTF8=\"1\"; python harness/eval.py 2>$null)",
+      "PowerShell(cd d:\\\\quant\\\\quantvn-vn-markets; $env:PYTHONUTF8=\"1\"; python harness/check.py 2>&1)",
+      "Bash(python -c \"from tools.data_tool import get_symbols; r = get_symbols\\(\\); print\\(r['data']\\)\")"
+    ]
+  }
+}

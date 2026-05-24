@@ -1,0 +1,3 @@
+symbol,best_period,oversold,overbought,sharpe,cagr,max_dd,win_rate,total_trades,total_return,oos_sharpe,is_default,recommendation,status,error
+GOOD,,,,,,,,,,,,ERROR,error,'best_oversold'
+BAD,,,,,,,,,,,,ERROR,error,CSV not found

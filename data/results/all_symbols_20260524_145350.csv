@@ -1,0 +1,14 @@
+symbol,best_period,oversold,overbought,sharpe,cagr,max_dd,win_rate,total_trades,total_return,oos_sharpe,is_default,recommendation,status,error
+ACB,14,30,70,0.0,0.0,0.0,0.0,0,0.0,0.0,True,REVIEW,ok,
+TCB,14,30,70,-1.181,7.19,5.98,60.87,23,14.18,0.0,True,REJECT,ok,
+STB,14,30,70,-1.422,2.06,6.39,42.11,19,3.98,0.0,True,REJECT,ok,
+VIC,14,30,70,-1.566,-2.23,4.91,11.11,9,-1.29,0.0,True,REJECT,ok,
+HPG,14,30,70,-1.736,-1.71,8.93,31.25,16,-3.24,0.0,True,REJECT,ok,
+MWG,14,30,70,-1.749,-10.08,22.87,22.73,22,-18.38,0.0,True,REJECT,ok,
+VNM,14,30,70,-1.841,4.32,5.21,38.89,18,8.41,0.0,True,REJECT,ok,
+FPT,21,30,75,-1.857,1.24,8.03,30.0,10,2.37,1.325,False,REJECT,ok,
+SSI,14,30,70,-1.935,-3.37,12.95,25.0,20,-6.34,0.0,True,REJECT,ok,
+VCB,14,35,75,-2.153,-1.2,5.0,40.0,20,-2.27,0.522,False,REJECT,ok,
+VHM,14,30,70,-2.844,-3.76,8.5,26.09,23,-7.06,0.0,True,REJECT,ok,
+MSN,14,30,70,-2.954,-3.06,10.18,41.67,24,-5.76,0.0,True,REJECT,ok,
+VN30F1M,,,,,,,,,,,,ERROR,error,Khong lay duoc data: Không có data cho VN30F1M trong khoảng 2023-06-01 → 2025-05-01

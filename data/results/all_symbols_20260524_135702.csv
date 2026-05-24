@@ -1,0 +1,3 @@
+symbol,best_period,sharpe,cagr,max_dd,recommendation,status,error
+GOOD,14,1.2,12.0,10.0,DEPLOY,ok,
+BAD,,,,,ERROR,error,CSV not found
