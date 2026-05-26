@@ -5,10 +5,12 @@ BREAKOUT_WINDOW = 20    # breakout window
 EMA_FAST        = 50    # trend filter
 EMA_SLOPE_BARS  = 10    # EMA phải đang đi lên trong 10 bar
 ATR_PERIOD      = 7
-ATR_CONFIRM     = 0.4   # tăng từ 0.2 → 0.4: chỉ vào lệnh khi breakout mạnh
+ATR_CONFIRM     = 0.4   # chỉ vào lệnh khi breakout đủ mạnh (> 0.4 ATR)
 TRAILING_PCT    = 0.06
-HARD_STOP_PCT   = 0.04  # giảm từ 8% → 4%: cắt lỗ nhanh hơn
-COOLDOWN_BARS   = 10    # tăng từ 5 → 10: tránh re-entry trong downtrend
+HARD_STOP_PCT   = 0.06  # nới từ 4% → 6%: tránh bị stop bởi noise 1H
+COOLDOWN_BARS   = 10    # tránh re-entry trong downtrend
+VOL_MA_PERIOD   = 20    # volume moving average window
+VOL_CONFIRM     = 1.2   # volume phải > 1.2x trung bình để xác nhận breakout
 
 
 def _atr(df: pd.DataFrame, period: int) -> pd.Series:
@@ -43,6 +45,7 @@ def gen_position(df: pd.DataFrame) -> pd.DataFrame:
     high     = df["High"]
     ema_fast = close.ewm(span=EMA_FAST, adjust=False).mean()
     atr      = _atr(df, ATR_PERIOD)
+    vol_ma   = df["volume"].rolling(VOL_MA_PERIOD).mean()
 
     rolling_high  = high.shift(1).rolling(BREAKOUT_WINDOW).max()
     ema_slope_ref = ema_fast.shift(EMA_SLOPE_BARS)
@@ -60,7 +63,10 @@ def gen_position(df: pd.DataFrame) -> pd.DataFrame:
         ema_f     = ema_fast.iloc[i]
         ema_ref   = ema_slope_ref.iloc[i]
 
-        if pd.isna(prev_high) or pd.isna(ema_f) or pd.isna(ema_ref) or pd.isna(atr_val):
+        vol_val   = df["volume"].iloc[i]
+        vol_ma_v  = vol_ma.iloc[i]
+
+        if pd.isna(prev_high) or pd.isna(ema_f) or pd.isna(ema_ref) or pd.isna(atr_val) or pd.isna(vol_ma_v):
             continue
 
         # ── Exit: trailing stop HOẶC hard stop ───────────────────
@@ -83,9 +89,10 @@ def gen_position(df: pd.DataFrame) -> pd.DataFrame:
         breakout_ok = price > prev_high + ATR_CONFIRM * atr_val
         bullish_ok  = price > open_.iloc[i]
         trend_ok    = price > ema_f
-        regime_ok   = ema_f > ema_ref  # EMA đang đi lên
+        regime_ok   = ema_f > ema_ref          # EMA50 đang đi lên
+        vol_ok      = vol_val > vol_ma_v * VOL_CONFIRM  # volume xác nhận
 
-        if breakout_ok and bullish_ok and trend_ok and regime_ok:
+        if breakout_ok and bullish_ok and trend_ok and regime_ok and vol_ok:
             in_trade    = True
             peak        = price
             entry_price = price
